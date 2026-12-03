@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Metadata section -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Rehan Ali's Profile</h1>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>About Me</h2>
+
+            <p>
+                Welcome to my personal webpage! I am a 
+                <strong>passionate</strong> web developer 
+                who loves building user-friendly and 
+                accessible websites.
+            </p>
+
+            <p>
+                In my free time, I enjoy exploring 
+                <em>creative</em> solutions to everyday challenges.
+            </p>
+
+        </section>
+
+        <section>
+            <h2>Hobbies & Interests</h2>
+
+            <p>Here are a few things I enjoy doing in my free time:</p>
+
+            <p>
+                <b>Badminton:</b> Playing badminton and enjoying the game.<br>
+
+                <b>Music:</b> Listening to music and exploring different genres.<br>
+
+                <b>Driving:</b> Going for drives and enjoying the journey.<br>
+
+                <b>Exploring Places:</b> Visiting new places and discovering new experiences.
+            </p>
+
+        </section>
+
+        <section>
+            <h2>Get In Touch</h2>
+
+            <p>
+                I am always open to discussing new projects, 
+                creative ideas, or opportunities to be part 
+                of your vision.
+            </p>
+
+            <p>
+                You can check out my work on my 
+                <a href="https://github.com" target="_blank">
+                    GitHub Profile
+                </a>.
+            </p>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
