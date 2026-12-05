@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University Chronicle &amp; Updates</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      font-size: 1rem;
+      background: #eef1f4;
+      color: #222;
+    }
+    header {
+      min-height: 17vh;
+      padding: 3.5vh 5vw;
+      color: #ffffff;
+      background: #2b2d42;
+    }
+    header h1 {
+      font-size: clamp(1.75rem, 3.8vw, 2.8rem);
+      margin: 0;
+    }
+    nav {
+      padding: 0.9rem 5vw;
+      background: #dce1e9;
+    }
+    nav a {
+      margin-right: 1.4rem;
+      color: #2b2d42;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .grid-container {
+      display: grid;
+      grid-template-columns: minmax(0, 2.2fr) minmax(240px, 1fr);
+      gap: 2.2vw;
+      padding: 3vh 5vw;
+    }
+    article, aside {
+      background: #ffffff;
+      padding: 1.6rem;
+      border-radius: 6px;
+    }
+    article {
+      margin-bottom: 1.2rem;
+    }
+    @media (max-width: 720px) {
+      .grid-container {
+        grid-template-columns: 1fr;
+        padding: 3vh 4vw;
+      }
+      nav a {
+        display: inline-block;
+        margin: 0.4rem 0.9rem 0.4rem 0;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/presentation.css">
+</head>
+<body>
+  <header>
+    <h1>The Campus Chronicle</h1>
+    <p>Stories, research highlights, and student announcements</p>
+  </header>
+
+  <nav aria-label="Primary sections">
+    <a href="#featured">Featured</a>
+    <a href="#innovation">Innovation</a>
+    <a href="#events">Events</a>
+  </nav>
+
+  <main class="grid-container">
+    <section id="featured">
+      <article>
+        <h2 id="innovation">CSE Students Build AI Study Tools</h2>
+        <p>Undergraduate developers are creating open-source web applications to help peers collaborate on coursework.</p>
+      </article>
+      <article>
+        <h2 id="events">Tech Expo &amp; Project Showcase 2026</h2>
+        <p>Upcoming campus exhibition will highlight live software prototypes, robotics demos, and guest talks.</p>
+      </article>
+    </section>
+
+    <aside>
+      <h2>Notice Board</h2>
+      <ul>
+        <li>Extended computer lab timings</li>
+        <li>Semester exam forms live now</li>
+        <li>UI/UX design bootcamp this Friday</li>
+      </ul>
+    </aside>
+  </main>
+</body>
+</html>

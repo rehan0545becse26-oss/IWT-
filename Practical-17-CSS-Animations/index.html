@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Motion: Transforms, Transitions &amp; Keyframes</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      padding: 28px;
+      color: #222;
+    }
+    .card-box {
+      display: inline-block;
+      margin: 22px;
+      padding: 24px 28px;
+      color: #ffffff;
+      background: #4338ca;
+      border-radius: 10px;
+      font-weight: 500;
+    }
+    .tilt-zoom:hover {
+      transform: rotate(-6deg) scale(1.1);
+    }
+    .smooth-shift {
+      background: #0f766e;
+      transition: transform 0.35s ease, background-color 0.35s ease;
+    }
+    .smooth-shift:hover {
+      transform: translateY(-10px);
+      background-color: #1e293b;
+    }
+    .bounce-loop {
+      background: #b45309;
+      animation: hoverPulse 1.8s ease-in-out infinite alternate;
+    }
+    @keyframes hoverPulse {
+      from { transform: translateY(0); }
+      to { transform: translateY(-15px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/presentation.css">
+</head>
+<body>
+  <h1>Interactive CSS Motion &amp; Effects</h1>
+  <p>Hover your cursor over the first two cards to trigger transforms and transitions.</p>
+
+  <div class="card-box tilt-zoom">2D Transform (Rotate &amp; Scale)</div>
+  <div class="card-box smooth-shift">CSS Transition (Lift &amp; Color)</div>
+  <div class="card-box bounce-loop">Keyframe Animation Loop</div>
+</body>
+</html>

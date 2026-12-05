@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Applicant Verification Form</title>
+  <link rel="stylesheet" href="../assets/presentation.css">
+</head>
+<body>
+  <h1>Applicant Verification &amp; Registration</h1>
+
+  <form action="#" method="post">
+    <div>
+      <label for="applicant-fullname">Full Name (Alphabets only):</label><br>
+      <input type="text" id="applicant-fullname" name="applicant_fullname"
+             placeholder="e.g. Rehan Ali" required minlength="3" maxlength="35"
+             pattern="[a-zA-Z\s]+" title="Please enter alphabets and spaces only">
+    </div>
+    <br>
+
+    <div>
+      <label for="applicant-age">Age (17–30 years):</label><br>
+      <input type="number" id="applicant-age" name="applicant_age"
+             placeholder="Enter age" min="17" max="30" required>
+    </div>
+    <br>
+
+    <div>
+      <label for="applicant-email">University / Personal Email:</label><br>
+      <input type="email" id="applicant-email" name="applicant_email"
+             placeholder="name@example.com" required>
+    </div>
+    <br>
+
+    <div>
+      <label for="contact-number">Contact Number (10 digits):</label><br>
+      <input type="tel" id="contact-number" name="contact_number"
+             placeholder="10-digit mobile number" required pattern="\d{10}"
+             maxlength="10" title="Must be a 10-digit phone number">
+    </div>
+    <br>
+
+    <div>
+      <label for="account-password">Account Password (At least 8 characters):</label><br>
+      <input type="password" id="account-password" name="account_password"
+             placeholder="Minimum 8 characters" required minlength="8">
+    </div>
+    <br>
+
+    <div>
+      <button type="submit">Verify &amp; Register</button>
+    </div>
+  </form>
+</body>
+</html>

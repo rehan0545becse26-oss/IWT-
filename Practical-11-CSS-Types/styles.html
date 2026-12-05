@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Styling Methods &amp; Units</title>
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Internal Stylesheet -->
+  <style>
+    h2 {
+      color: #2e7d32;
+      font-family: 'Trebuchet MS', sans-serif;
+    }
+    .highlight-box {
+      background-color: rgb(224, 242, 254);
+      padding: 12px;
+    }
+    #accent-text {
+      color: hsl(265, 75%, 45%);
+      font-size: 1.25em;
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/presentation.css">
+</head>
+<body>
+  <h1>Methods of Applying CSS</h1>
+
+  <p style="color: #b45309; font-size: 17px;">1. Styled directly using INLINE CSS attributes.</p>
+
+  <h2>2. Heading Styled via Internal CSS</h2>
+  <p class="highlight-box">This block demonstrates an internal class selector using RGB background colors.</p>
+
+  <p id="accent-text">3. Styled with a unique ID selector and HSL color notation.</p>
+
+  <p class="external">4. Styled using rules imported from the external style.css file.</p>
+
+  <p>CSS Measurement Units:
+    <span style="font-size: 18px;">18px</span>,
+    <span style="font-size: 1.4em;">1.4em</span>,
+    <span style="font-size: 140%;">140%</span>,
+    <span style="display: inline-block; width: 12vw;">12vw</span>
+  </p>
+</body>
+</html>

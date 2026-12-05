@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student Hub: an interactive university community platform for societies, workshops, and peer collaboration.">
+  <title>Student Hub | University Community</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../assets/presentation.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">Student Hub</a>
+    <nav aria-label="Primary navigation">
+      <a href="#mission">Mission</a>
+      <a href="#societies">Societies</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#reach-out">Reach Out</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">INNOVATE &middot; COLLABORATE &middot; GROW</p>
+        <h1>One campus. Endless opportunities.</h1>
+        <p>Join technical societies, attend hands-on workshops, and collaborate with peers across disciplines.</p>
+        <a class="cta" href="#societies">Browse Societies</a>
+      </div>
+      <img src="campus.svg" alt="Graphic illustration of university campus buildings">
+    </section>
+
+    <section id="mission" class="section">
+      <h2>Our Mission</h2>
+      <p>Student Hub connects learners across Chitkara University through peer-led clubs, technical hackathons, and cultural activities.</p>
+    </section>
+
+    <section id="societies" class="section">
+      <h2>Student Societies</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Developer Society</h3>
+          <p>Sharpen algorithmic thinking, contribute to open source, and ship web apps.</p>
+        </article>
+        <article class="card">
+          <h3>Design &amp; Media Club</h3>
+          <p>Dive into UI/UX prototyping, digital photography, and visual storytelling.</p>
+        </article>
+        <article class="card">
+          <h3>Performing Arts Club</h3>
+          <p>Jam with fellow musicians, practice vocals, and perform at campus fests.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="schedule" class="section">
+      <h2>Featured Events</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Frontend Bootcamp</h3>
+          <p>Hands-on session covering modern CSS Grid, Flexbox, and accessibility.</p>
+        </article>
+        <article class="card">
+          <h3>Annual Tech Expo</h3>
+          <p>Demonstrate working prototypes and exchange feedback with mentors.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="reach-out" class="section">
+      <h2>Get in Touch</h2>
+      <form id="contactForm">
+        <label for="name">Full Name</label>
+        <input id="name" name="name" placeholder="e.g. Rehan Ali" required>
+
+        <label for="email">University Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.edu" required>
+
+        <label for="message">Your Inquiry</label>
+        <textarea id="message" name="message" rows="4" placeholder="Ask about joining a society or event..." required></textarea>
+
+        <button type="submit">Submit Inquiry</button>
+        <p id="status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Student Hub | Built by Rehan Ali</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

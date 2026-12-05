@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Student Bistro Menu</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: #f4f7f5;
+      color: #1f2d27;
+    }
+    header {
+      text-align: center;
+      padding: 28px 20px;
+      background: #234e3f;
+      color: #ffffff;
+    }
+    .grid-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: stretch;
+      gap: 22px;
+      padding: 28px;
+    }
+    .dish-card {
+      flex: 1 1 230px;
+      max-width: 290px;
+      padding: 20px;
+      background: #ffffff;
+      border: 1px solid #d2e0d9;
+      border-radius: 10px;
+      text-align: center;
+    }
+    .dish-emoji {
+      font-size: 50px;
+    }
+    .tag-price {
+      color: #1b6b50;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    @media (max-width: 620px) {
+      header { padding: 20px 12px; }
+      .grid-wrap { padding: 16px; gap: 14px; }
+      .dish-card { flex-basis: 100%; max-width: none; }
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/presentation.css">
+</head>
+<body>
+  <header>
+    <h1>University Bistro &amp; Snacks</h1>
+    <p>Quick bites and beverages served all day</p>
+  </header>
+
+  <main class="grid-wrap">
+    <article class="dish-card">
+      <div class="dish-emoji" aria-hidden="true">🍔</div>
+      <h2>Veggie Burger</h2>
+      <p>Crispy patty with lettuce and house sauce</p>
+      <p class="tag-price">₹120</p>
+    </article>
+
+    <article class="dish-card">
+      <div class="dish-emoji" aria-hidden="true">🌯</div>
+      <h2>Paneer Wrap</h2>
+      <p>Grilled cottage cheese with mint dressing</p>
+      <p class="tag-price">₹135</p>
+    </article>
+
+    <article class="dish-card">
+      <div class="dish-emoji" aria-hidden="true">🍜</div>
+      <h2>Hakka Noodles</h2>
+      <p>Stir-fried noodles with crunchy vegetables</p>
+      <p class="tag-price">₹140</p>
+    </article>
+
+    <article class="dish-card">
+      <div class="dish-emoji" aria-hidden="true">🧋</div>
+      <h2>Iced Cold Coffee</h2>
+      <p>Chilled blended coffee topped with cocoa</p>
+      <p class="tag-price">₹95</p>
+    </article>
+  </main>
+</body>
+</html>

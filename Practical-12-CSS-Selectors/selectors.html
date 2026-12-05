@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Selectors &amp; Specificity Demo</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      color: #2b2b2b;
+      margin: 24px;
+    } /* Base styles inherited by child elements */
+
+    h1 { color: #1b4332; }                               /* Element selector */
+    .tech { color: #2d6a4f; }                            /* Class selector */
+    #student-title { font-size: 23px; font-weight: bold; } /* ID selector */
+    a[target="_blank"] { color: #9d4edd; }               /* Attribute selector */
+    ul li.tech { background: #d8f3dc; }                  /* Descendant + class selector */
+    p.tech { border-left: 4px solid #2d6a4f; padding-left: 10px; }
+
+    /* Specificity comparison */
+    p { color: #1d4ed8; }                                /* Specificity: (0,0,1) */
+    .sample { color: #d97706; }                          /* Specificity: (0,1,0) */
+    #sample-id { color: #dc2626; }                       /* Specificity: (1,0,0) - highest */
+
+    .profile-box {
+      border: 2px solid #1b4332;
+      padding: 16px;
+      width: 440px;
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/presentation.css">
+</head>
+<body>
+  <h1>Student Profile &amp; CSS Selectors</h1>
+
+  <div class="profile-box">
+    <p id="student-title">Rehan Ali</p>
+    <p>Program: B.E. Computer Science, Chitkara University</p>
+    <p class="tech">Core Skill: Semantic HTML5</p>
+    <ul>
+      <li class="tech">Modern CSS3</li>
+      <li>Data Structures in C</li>
+    </ul>
+    <p>Website: <a href="https://example.com" target="_blank">example.com</a></p>
+  </div>
+
+  <h2>CSS Specificity Hierarchy</h2>
+  <p>Standard paragraph styled by element selector (blue)</p>
+  <p class="sample">Class selector overrides the element rule (amber)</p>
+  <p class="sample" id="sample-id">ID selector overrides both class and element rules (red)</p>
+
+  <h2>Property Inheritance</h2>
+  <div style="color: #0f766e; font-style: italic;">
+    Parent container text
+    <p>This nested paragraph inherits italic styling from its parent, while its text color is overridden by the global p selector.</p>
+  </div>
+</body>
+</html>

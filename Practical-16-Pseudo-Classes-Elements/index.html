@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Pseudo-Selectors Demonstration</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      margin: 32px;
+      line-height: 1.65;
+      color: #222;
+    }
+    a:hover { color: #0f766e; }
+    a:visited { color: #6d28d9; }
+    input:focus { outline: 3px solid #2563eb; }
+    li:first-child { font-weight: bold; }
+    li:nth-child(even) { background: #e6f4ea; }
+    .tip::before {
+      content: "Tip: ";
+      color: #15803d;
+      font-weight: bold;
+    }
+    .remark::after {
+      content: " [Verified]";
+      color: #555;
+      font-style: italic;
+    }
+    p::first-letter {
+      font-size: 1.75em;
+      font-weight: bold;
+      color: #0f4c81;
+    }
+    ::selection {
+      background: #bae6fd;
+      color: #0f172a;
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/presentation.css">
+</head>
+<body>
+  <h1>Exploring Pseudo-Classes &amp; Pseudo-Elements</h1>
+
+  <p><a href="https://developer.mozilla.org/" target="_blank">Hover or click to test link states</a></p>
+
+  <label for="query-box">Select this text field:</label>
+  <input id="query-box" type="text" placeholder="Type here to see :focus">
+
+  <h2>Child Pseudo-Classes</h2>
+  <ul>
+    <li>Semantic HTML5</li>
+    <li>Modern CSS3</li>
+    <li>DOM &amp; JavaScript</li>
+    <li>Responsive Layouts</li>
+  </ul>
+
+  <p class="tip">This line automatically inserts a prefix via the ::before pseudo-element.</p>
+  <p class="remark">Clean stylesheets separate structure from presentation.</p>
+</body>
+</html>

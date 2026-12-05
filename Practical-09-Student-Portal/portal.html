@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University Student Dashboard</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #eef2f6;
+      color: #1e293b;
+    }
+    header {
+      background: #0f4c81;
+      color: #ffffff;
+      padding: 16px 28px;
+    }
+    nav {
+      background: #1e293b;
+      display: flex;
+    }
+    nav a {
+      color: #f8fafc;
+      padding: 12px 22px;
+      text-decoration: none;
+    }
+    nav a:hover, nav a.current {
+      background: #0f4c81;
+    }
+    main {
+      max-width: 880px;
+      margin: 24px auto;
+      padding: 0 18px;
+    }
+    .panel {
+      background: #ffffff;
+      border-radius: 6px;
+      padding: 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+    .action-btn {
+      background: #0f4c81;
+      color: #ffffff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .action-btn:hover {
+      background: #1665a8;
+    }
+    label {
+      display: block;
+      margin: 12px 0 5px;
+      font-weight: 600;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+    }
+    .alert-box {
+      display: none;
+      margin-top: 14px;
+      padding: 12px;
+      border-radius: 4px;
+    }
+    .alert-ok {
+      background: #dcfce7;
+      color: #166534;
+    }
+    .alert-err {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/presentation.css">
+</head>
+<body>
+  <header>
+    <h1>Chitkara University Student Dashboard</h1>
+  </header>
+
+  <nav>
+    <a class="current" href="#overview">Overview</a>
+    <a href="#subjects">Subjects</a>
+    <a href="#suggestions">Suggestions</a>
+    <a href="#signout">Sign Out</a>
+  </nav>
+
+  <main>
+    <section class="panel" id="overview">
+      <h2>Hello, Rehan Ali</h2>
+      <p>Overall Attendance: 91% &nbsp;|&nbsp; Upcoming Tasks: 1</p>
+      <button class="action-btn" type="button">Check Class Schedule</button>
+    </section>
+
+    <section class="panel" id="suggestions">
+      <h2>Course &amp; Campus Feedback</h2>
+      <form id="feedbackForm">
+        <label for="studentName">Student Name</label>
+        <input id="studentName" type="text" placeholder="Enter your full name">
+
+        <label for="studentComment">Comments / Suggestions</label>
+        <input id="studentComment" type="text" placeholder="Share your thoughts here">
+
+        <p><button class="action-btn" type="submit">Submit Feedback</button></p>
+        <div id="statusBanner" class="alert-box" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <script>
+    const form = document.getElementById("feedbackForm");
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const studentName = document.getElementById("studentName").value.trim();
+      const commentText = document.getElementById("studentComment").value.trim();
+      const banner = document.getElementById("statusBanner");
+
+      banner.style.display = "block";
+
+      if (!studentName || !commentText) {
+        banner.className = "alert-box alert-err";
+        banner.textContent = "All fields are required before submitting.";
+      } else {
+        banner.className = "alert-box alert-ok";
+        banner.textContent = `Thanks, ${studentName}! Your response has been recorded.`;
+      }
+    });
+  </script>
+</body>
+</html>

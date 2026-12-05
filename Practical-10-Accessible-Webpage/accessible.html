@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Campus Inquiry Portal</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      line-height: 1.65;
+      margin: 0;
+      color: #212529;
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+    }
+    .skip-link:focus {
+      left: 14px;
+      top: 14px;
+      background: #fff3cd;
+      color: #000;
+      padding: 8px 12px;
+      font-weight: bold;
+    }
+    header {
+      background: #2b4c3f;
+      color: #ffffff;
+      padding: 18px 28px;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 22px;
+      margin: 0;
+      padding: 12px 28px;
+      background: #e3ede9;
+    }
+    a {
+      color: #1e3a2f;
+      font-weight: 500;
+    }
+    a:focus, input:focus, button:focus, select:focus {
+      outline: 3px solid #d97706;
+      outline-offset: 3px;
+    }
+    main {
+      padding: 24px 28px;
+      max-width: 780px;
+    }
+    fieldset {
+      border: 1px solid #555;
+      padding: 16px;
+      border-radius: 4px;
+    }
+    input, select {
+      padding: 8px;
+      margin: 5px 0 12px;
+    }
+    button {
+      background: #2b4c3f;
+      color: #ffffff;
+      border: 0;
+      padding: 10px 20px;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/presentation.css">
+</head>
+<body>
+  <a class="skip-link" href="#content-area">Jump directly to main content</a>
+
+  <header>
+    <h1>University Student Helpdesk</h1>
+  </header>
+
+  <nav aria-label="Primary site navigation">
+    <ul>
+      <li><a href="#content-area">Campus Overview</a></li>
+      <li><a href="#inquiry-section">Student Inquiry</a></li>
+    </ul>
+  </nav>
+
+  <main id="content-area">
+    <h2>Life on Campus</h2>
+    <figure>
+      <img src="campus.svg" alt="Group of university students collaborating inside the campus library" width="380">
+      <figcaption>Collaborative study session at the central library</figcaption>
+    </figure>
+
+    <h2 id="inquiry-section">Submit an Inquiry</h2>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Applicant Information</legend>
+
+        <label for="student-fullname">Student Name (Required)</label><br>
+        <input type="text" id="student-fullname" name="student_fullname" required aria-required="true"><br>
+
+        <label for="student-email">Email ID</label><br>
+        <input type="email" id="student-email" name="student_email" aria-describedby="email-note"><br>
+        <span id="email-note">Your email is kept private and used solely for responding to your query.</span><br>
+
+        <label for="branch-select">Engineering Branch</label><br>
+        <select id="branch-select" name="branch">
+          <option value="cse">Computer Science (CSE)</option>
+          <option value="ece">Electronics &amp; Communication (ECE)</option>
+          <option value="me">Mechanical Engineering (ME)</option>
+        </select><br>
+
+        <button type="submit">Submit Inquiry</button>
+      </fieldset>
+    </form>
+  </main>
+</body>
+</html>

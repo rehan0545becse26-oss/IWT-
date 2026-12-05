@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Box Model Showcase</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: #e9ecef;
+    }
+    .item-box {
+      width: 340px;
+      min-height: 410px;
+      margin: 25px auto;
+      padding: 24px;
+      border: 2px solid #cbd5e1;
+      border-radius: 12px;
+      background: #ffffff;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    }
+    .item-thumb {
+      width: 100%;
+      height: 165px;
+      object-fit: contain;
+      padding: 14px;
+      background: #f1f5f9;
+      border-radius: 8px;
+    }
+    h1 {
+      font-size: 22px;
+      margin: 20px 0 10px;
+      color: #1e293b;
+    }
+    .summary {
+      line-height: 1.55;
+      color: #475569;
+    }
+    .cost {
+      font-size: 21px;
+      font-weight: bold;
+      color: #15803d;
+    }
+    .action-link {
+      display: inline-block;
+      padding: 12px 22px;
+      margin-top: 10px;
+      background: #0f766e;
+      color: #ffffff;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .action-link:hover {
+      background: #115e59;
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/presentation.css">
+</head>
+<body>
+  <article class="item-box">
+    <img class="item-thumb" src="product.svg" alt="Portable notebook computer graphic">
+    <h1>Developer Ultrabook</h1>
+    <p class="summary">Compact and fast notebook built for software development, lab work, and daily multitasking.</p>
+    <p class="cost">₹48,500</p>
+    <a class="action-link" href="#specifications">Explore Specs</a>
+  </article>
+</body>
+</html>
